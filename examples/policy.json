@@ -1,0 +1,5 @@
+{"agents":[
+ {"name":"researcher","audience":"search-api","scopes":["read:docs","read:web"],"expires_minutes":60},
+ {"name":"deployer","audience":"cloud","scopes":["admin","exec"],"expires_minutes":10080,"can_delegate":true},
+ {"name":"helper","scopes":["*"]}
+]}
